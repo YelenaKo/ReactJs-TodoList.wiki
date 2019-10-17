@@ -28,4 +28,23 @@ $primery-color-variable: rgb(34, 53, 107);
 }
 ```
   
+## Using SASS functions:
 
+```
+$colors: (
+    "primary-background": #fff9d4,
+    "primary-blue": #22356b,
+    "btn-blue": #121c3a,
+    "primary-red": #ff0000,
+    "primary-white": #ffffff,
+    "input-focuse": #e8f0fe,
+);
+
+@function color( $color-name ) {
+    @return map-get( $colors , $color-name );
+}
+
+.container{
+   background: color(primary-blue);
+}
+```
