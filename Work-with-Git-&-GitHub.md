@@ -1,32 +1,63 @@
- ## Set a new remote:
+## CONFIGURE TOOLING
+### Configure user information for all local repositories
+```
+$ git config --global user.name "[name]" (Sets the name you want to be attached to your commit transactions)
+```
+```
+$ git config --global user.email "[email address]" (Sets the email you want to be attached to your commit transactions)
+```
+
+## Set a new remote:
 
 `git remote add origin https://github.com/user/repo.git`
 
+## Create new local repositories:
+
+```
+$ git init [project-name] (Creates a new local repository with the specified name)
+```
+```
+$ git clone [url] (Downloads a project and its entire version history)
+```
 
 ## Update the local repository from remote:
 
+🚀  
 `git pull [remote repository] [repository]`
 
 ## Branching a repository:
 
+🚀  
 ```
+git branch [name of a new branch] 
+or
 git checkout -b [name of a new branch]
 or 
 git checkout [master or another branch]
 ```
 
+```
+git merge [branch] (Combines the specified branch’s history into the current branch)
+```
+
+```
+$ git branch -d [branch-name] (Deletes the specified branch)
+```
 ## Commit and push:
 
+🚀 
 ```
 git add -A
 or 
-git add --all
+git add --all 
 or 
 git add .
 ```
+🚀 
 
 `git commit -m "message"`
 
+🚀 
 ```
 git push --all origin
 or
