@@ -16,12 +16,12 @@ To deploy to production:
 
 🚀 `npm run build`
 
-The basic apps structure is:
+The basic app's structure is:
 
 ```
 my-app/
   README.md
-  node_modules/
+  node_modules
   package.json
   public/
     index.html
