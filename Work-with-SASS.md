@@ -18,6 +18,7 @@ npm rebuild node-sass
 ```
 npm install --save node-sass
 ```
+---
 
 ## SASS variables:
 ```
@@ -25,6 +26,17 @@ $primery-color-variable: rgb(34, 53, 107);
 
 .container{
   background: $primery-color-variable;
+}
+```
+```
+$colors: (
+    "primary-background": #fff9d4,
+    "primary-blue": #22356b,
+    "btn-blue": #121c3a,
+);
+
+a{
+  font-weight: map-get( $colors, primary-blue );
 }
 ```
   
