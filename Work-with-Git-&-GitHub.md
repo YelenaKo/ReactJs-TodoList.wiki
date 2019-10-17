@@ -39,11 +39,11 @@ git checkout [master or another branch]
 ```
 
 ```
-git merge [branch] (Combines the specified branch’s history into the current branch)
+git merge [branch] (combines the specified branch’s history into the current branch)
 ```
 
 ```
-$ git branch -d [branch-name] (Deletes the specified branch)
+$ git branch -d [branch-name] (deletes the specified branch)
 ```
 ## Commit and push:
 
@@ -74,5 +74,5 @@ git push --all origin master
 git rm [file] (delete the file from the working directory and stages the deletion)
 ```
 ```
-git mv [file-original] [file-renamed] (Changes the file name and prepares it for commit)
+git mv [file-original] [file-renamed] (changes the file name and prepares it for commit)
 ```
