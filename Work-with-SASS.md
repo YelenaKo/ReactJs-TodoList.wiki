@@ -58,3 +58,30 @@ $colors: (
    background: color(primary-blue);
 }
 ```
+## @mixin
+```
+@mixin primaryButton {
+    cursor: pointer;
+    text-align: center;
+    background: color(btn-blue);
+}
+
+button{
+    @include primaryButton;
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
