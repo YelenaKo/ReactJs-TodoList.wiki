@@ -1,5 +1,5 @@
 ## CONFIGURE TOOLING
-### Configure user information for all local repositories
+### Configure user information for all local repositories:
 ```
 $ git config --global user.name "[name]" 
 (Sets the name you want to be attached to your commit transactions)
