@@ -70,7 +70,16 @@ button{
     @include primaryButton;
 }
 ```
-
+```
+@mixin primaryButton ($switch){
+    cursor: pointer;
+    text-align: center;
+    background: $switch;
+}
+button{
+    @include primaryButton(blue);
+}
+```
 
 
 
