@@ -71,10 +71,10 @@ button{
 }
 ```
 ```
-@mixin primaryButton ($switch){
+@mixin primaryButton ($property){
     cursor: pointer;
     text-align: center;
-    background: $switch;
+    background: $property;
 }
 button{
     @include primaryButton(blue);
