@@ -58,7 +58,7 @@ $colors: (
    background: color(primary-blue);
 }
 ```
-## @mixin
+## @mixin and @include
 ```
 @mixin primaryButton {
     cursor: pointer;
