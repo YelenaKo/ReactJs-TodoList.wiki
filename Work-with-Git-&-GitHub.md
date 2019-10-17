@@ -1,10 +1,12 @@
 ## CONFIGURE TOOLING
 ### Configure user information for all local repositories
 ```
-$ git config --global user.name "[name]" (Sets the name you want to be attached to your commit transactions)
+$ git config --global user.name "[name]" 
+(Sets the name you want to be attached to your commit transactions)
 ```
 ```
-$ git config --global user.email "[email address]" (Sets the email you want to be attached to your commit transactions)
+$ git config --global user.email "[email address]" 
+(Sets the email you want to be attached to your commit transactions)
 ```
 
 ## Set a new remote:
@@ -66,4 +68,11 @@ or
 git push --all origin master
 ``` 
 
+## Refactor file names:
 
+```
+git rm [file] (delete the file from the working directory and stages the deletion)
+```
+```
+git mv [file-original] [file-renamed] (Changes the file name and prepares it for commit)
+```
