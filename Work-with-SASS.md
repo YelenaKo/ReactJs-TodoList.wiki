@@ -19,8 +19,9 @@ npm rebuild node-sass
 npm install --save node-sass
 ```
 ---
+## SCSS
 
-## SCSS variables:
+## Variables:
 ```
 $primery-color-variable: rgb(34, 53, 107);
 
@@ -28,9 +29,11 @@ $primery-color-variable: rgb(34, 53, 107);
   background: $primery-color-variable;
 }
 ```
+## At-Rules:
 
-## Using SCSS functions:
-### map-get($map, $key)
+###  Functions:
+
+#### map-get($map, $key)
 
 ```
 $colors: (
