@@ -14,7 +14,7 @@ http://localhost:3000/
 
 To deploy to production:
 
-:octocat: `npm run build`
+🚀 `npm run build`
 
 The basic apps structure is:
 
