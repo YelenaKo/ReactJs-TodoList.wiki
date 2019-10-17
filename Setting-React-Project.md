@@ -2,11 +2,11 @@
 
 To create React App:
 
-`npx create-react-app my-app`  
+:octocat: `npx create-react-app my-app`  
 
-`cd [my-app-folder]`
+:octocat: `cd [my-app-folder]`
 
-`npm start`
+:octocat: `npm start`
 
 To see your app use:
 
@@ -14,9 +14,9 @@ http://localhost:3000/
 
 To deploy to production:
 
-`npm run build`
+:octocat: `npm run build`
 
-The basic structure is:
+The basic apps structure is:
 
 ```
 my-app/
