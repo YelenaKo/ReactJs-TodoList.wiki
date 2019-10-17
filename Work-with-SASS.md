@@ -1,6 +1,6 @@
 # CSS to SCSS
 
-## Install:
+## Install & rebuild:
 
 ```
 npm install -g sass
