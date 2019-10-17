@@ -19,4 +19,13 @@ npm rebuild node-sass
 npm install --save node-sass
 ```
 
+## SASS variables:
+```
+$primery-color-variable: rgb(34, 53, 107);
+
+.container{
+  background: $primery-color-variable;
+}
+```
+  
 
