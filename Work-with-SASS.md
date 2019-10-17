@@ -31,7 +31,7 @@ $primery-color-variable: rgb(34, 53, 107);
 ```
 ## At-Rules:
 
-###  Functions:
+###  @functions:
 
 #### map-get($map, $key)
 
