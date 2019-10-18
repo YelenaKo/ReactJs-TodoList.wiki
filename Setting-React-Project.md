@@ -1,3 +1,8 @@
+* [Quick start creation React App](#quick-start-creation-react-app)
+* [Deploy to production](#to-deploy-to-production)
+* [React Router DOM](#react-router-dom)
+* [Generate a unique ID with node.js](#generate-a-unique-id-with-nodejs)
+
 ## Quick start creation React App:
 
 ### To create React App:
