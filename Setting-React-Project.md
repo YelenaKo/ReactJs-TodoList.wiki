@@ -54,7 +54,7 @@ npm install --save react-router-dom
 ```
 > *for GitHub Pages
 
-in rendering page: 
+in a rendering page: 
 ```
 import {HashRouter as Router, Route} from 'react-router-dom';
 
