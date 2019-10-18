@@ -1,4 +1,4 @@
-:octocat:   [Setting React Project](https://github.com/YelenaKo/ReactJs-TodoList/wiki/Setting-React-Project)
+:octocat:   [Setting React Project](Setting-React-Project)
 
 ```
 ╔  Quick start creation React App
@@ -6,7 +6,7 @@
 ╠  React Router DOM
 ╚  Generate a unique ID with node.js
 ```
-:octocat:   [Git & GitHub](https://github.com/YelenaKo/ReactJs-TodoList/wiki/Work-with-Git-&-GitHub)
+:octocat:   [Git & GitHub](Work-with-Git-&-GitHub)
 
 ```
 ╔  Configure user information for all local repositories
@@ -17,7 +17,7 @@
 ╠  Commit and push
 ╚  Refactor file names
 ```
-:octocat:   [SASS](https://github.com/YelenaKo/ReactJs-TodoList/wiki/Work-with-SASS)
+:octocat:   [SASS](Work-with-SASS)
 
 ```
 ╔  CSS to SCSS: Install & rebuild 
