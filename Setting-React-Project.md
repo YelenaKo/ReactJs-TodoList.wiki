@@ -1,6 +1,6 @@
 ## Quick start creation React App:
 
-To create React App:
+### To create React App:
 
 :octocat: `npx create-react-app my-app`  
 
@@ -8,15 +8,15 @@ To create React App:
 
 :octocat: `npm start`
 
-To see your app use:
+### To see your app use:
 
 http://localhost:3000/ 
 
-To deploy to production:
+### To deploy to production:
 
 🚀 `npm run build`
 
-The basic app's structure is:
+### The basic app's structure is:
 
 ```
 my-app/
@@ -33,4 +33,18 @@ my-app/
     index.css
     index.js
     logo.svg
+```
+
+### Generate a unique ID with node.js:
+```
+npm install uuid
+```
+```
+`npm start`
+```
+```
+const newTodo = {
+        id:uuid.v4(),
+        title### ### ### ### 
+      }
 ```
