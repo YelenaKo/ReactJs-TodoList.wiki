@@ -52,12 +52,16 @@ const newTodo = {
 ```
 npm install --save react-router-dom
 ```
-> *for GitHub Pages
 
 in a rendering page: 
 ```
+import { BrowserRouter as Router, Route } from 'react-router-dom';
+```
+> *for GitHub Pages use HashRouter:
+```
 import {HashRouter as Router, Route} from 'react-router-dom';
-
+```
+```
 <Router>
       <Route exact path='/' render={props => (<React.Fragment>...</React.Fragment>)} />
       <Route path= '/about' component={ About } />
