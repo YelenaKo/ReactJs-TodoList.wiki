@@ -38,13 +38,11 @@ my-app/
 ### Generate a unique ID with node.js:
 ```
 npm install uuid
-```
-```
-`npm start`
+npm start
 ```
 ```
 const newTodo = {
         id:uuid.v4(),
-        title### ### ### ### 
+        title
       }
 ```
