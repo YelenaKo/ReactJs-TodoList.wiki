@@ -46,3 +46,24 @@ const newTodo = {
         title
       }
 ```
+### React Router DOM
+
+```
+npm install --save react-router-dom
+```
+> *for GitHub Pages
+```
+import {HashRouter as Router, Route} from 'react-router-dom';
+
+<Router>
+      <Route exact path='/' render={props => (<React.Fragment>...</React.Fragment>)} />
+      <Route path= '/about' component={ About } />
+</Router>
+
+--------------------------------------------------------------------
+
+import { Link } from 'react-router-dom';
+
+<Link to= '/'>Home</Link>
+<Link to= '/about'>About</Link> 
+```
