@@ -113,6 +113,20 @@ body {
     }
 }
 ```
+```
+@mixin media-md {
+    @media screen and(min-width: 768px){
+        @content;
+    }
+}
+
+@include media-md{
+    .container{
+        background-color: color(primary-blue);
+    }
+}
+```
+
 ## @extend 
 ```
 <div class="content1 content2" />
