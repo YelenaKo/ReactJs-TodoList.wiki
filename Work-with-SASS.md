@@ -23,10 +23,10 @@ npm install --save node-sass
 
 ## Variables:
 ```
-$primery-color-variable: rgb(34, 53, 107);
+$primary-color-variable: rgb(34, 53, 107);
 
 .container{
-  background: $primery-color-variable;
+  background: $primary-color-variable;
 }
 ```
 ## At-Rules:
@@ -83,9 +83,18 @@ button{
     @include primaryButton(blue);
 }
 ```
-
-
-
+```
+@mixin switch( $allow: true ){
+    @if $allow{
+        background: $primery-color;
+    }@else{
+        background: lighten($primary-color, 30%);
+    }
+}
+.button{
+    @include switch( $allow: true )
+}
+```
 
 
 
