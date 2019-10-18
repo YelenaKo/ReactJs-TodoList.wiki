@@ -5,7 +5,7 @@
 * [Branching a repository](#branching-a-repository)
 * [Commit and push](#commit-and-push)
 * [Refactor file names](#refactor-file-names)
-
+---
 ## CONFIGURE TOOLING
 ### Configure user information for all local repositories:
 ```
