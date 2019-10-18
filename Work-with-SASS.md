@@ -1,13 +1,13 @@
 # CSS to SCSS
 
-* [Install & rebuild](#install-rebuild) 
-* SCSS variables
-* At-Rules
-* @functions
-* map-get
-* @mixin and @include
-* @content
-* @extend
+* [Install & rebuild](#install--rebuild)
+* [SCSS variables](#variables) 
+* [At-Rules](#at-rules)
+    * [@functions](#functions)
+        * [map-get](#map-getmap-key)
+    * [@mixin and @include](#mixin-and-include)
+    * [@content](#content)
+    * [@extend](#extend)
 
 ## Install & rebuild:
 
@@ -28,7 +28,7 @@ npm rebuild node-sass
 npm install --save node-sass
 ```
 ---
-## SCSS(#install-rebuild) 
+## SCSS
 
 ## Variables:
 ```
