@@ -31,4 +31,4 @@
 ```
 ---
 
-#### * [Resources](resources.md)
+#### * [Resources](Resources)
