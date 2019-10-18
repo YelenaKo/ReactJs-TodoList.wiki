@@ -1,3 +1,11 @@
+* [Configure user information for all local repositories](#configure-tooling)
+* [Set a new remote](#set-a-new-remote)
+* [Create new local repositories](#create-new-local-repositories)
+* [Update the local repository from remote](#update-the-local-repository-from-remote)
+* [Branching a repository](#branching-a-repository)
+* [Commit and push](#commit-and-push)
+* [Refactor file names](#refactor-file-names)
+
 ## CONFIGURE TOOLING
 ### Configure user information for all local repositories:
 ```
