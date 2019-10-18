@@ -113,6 +113,22 @@ body {
     }
 }
 ```
+## @extend 
+```
+<div class="content1 content2" />
+
+.content2 {
+     @extend .content1;
+}
+```
+```
+<div class="content1" />
+<div class="content2" />     
+
+.content2 {
+     @extend .content1;
+}
+```
 
 
 
