@@ -8,7 +8,7 @@
     * [@mixin and @include](#mixin-and-include)
     * [@content](#content)
     * [@extend](#extend)
-
+---
 ## Install & rebuild:
 
 ```
