@@ -35,18 +35,7 @@ my-app/
     logo.svg
 ```
 ---
-### Generate a unique ID with node.js:
-```
-npm install uuid
-npm start
-```
-```
-const newTodo = {
-        id:uuid.v4(),
-        title
-      }
-```
----
+
 ### React Router DOM
 
 ```
@@ -73,5 +62,17 @@ import { Link } from 'react-router-dom';
 
 <Link to= '/'>Home</Link>
 <Link to= '/about'>About</Link> 
+```
+---
+### Generate a unique ID with node.js:
+```
+npm install uuid
+npm start
+```
+```
+const newTodo = {
+        id:uuid.v4(),
+        title
+      }
 ```
 ---
