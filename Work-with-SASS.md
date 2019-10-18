@@ -84,19 +84,34 @@ button{
 }
 ```
 ```
-@mixin switch( $allow: true ){
-    @if $allow{
-        background: $primery-color;
+@mixin switch( $container-width, $container-color){
+    @if $container-width >= 768px {
+        background: $container-color;
     }@else{
-        background: lighten($primary-color, 30%);
+        background: lighten($container-color, 30%);
     }
 }
-.button{
-    @include switch( $allow: true )
+
+.container{
+    @include switch( 800px, $primary-color )
 }
 ```
+```
+$mobile: 768px;
 
+@mixin mobile {
+    @media(max-width: $mobile){
+        @content;
+    }
+}
 
+body {
+    margin: 0; 
+    @include mobile{ 
+      background-color: color(primary-blue);
+    }
+}
+```
 
 
 
