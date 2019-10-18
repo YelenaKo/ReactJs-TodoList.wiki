@@ -96,6 +96,7 @@ button{
     @include switch( 800px, $primary-color )
 }
 ```
+## @content;
 ```
 $mobile: 768px;
 
