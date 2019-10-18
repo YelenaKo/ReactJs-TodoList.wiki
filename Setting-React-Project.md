@@ -34,7 +34,7 @@ my-app/
     index.js
     logo.svg
 ```
-
+---
 ### Generate a unique ID with node.js:
 ```
 npm install uuid
@@ -46,12 +46,15 @@ const newTodo = {
         title
       }
 ```
+---
 ### React Router DOM
 
 ```
 npm install --save react-router-dom
 ```
 > *for GitHub Pages
+
+in rendering page: 
 ```
 import {HashRouter as Router, Route} from 'react-router-dom';
 
@@ -59,11 +62,12 @@ import {HashRouter as Router, Route} from 'react-router-dom';
       <Route exact path='/' render={props => (<React.Fragment>...</React.Fragment>)} />
       <Route path= '/about' component={ About } />
 </Router>
-
---------------------------------------------------------------------
-
+```
+inside  component:
+```
 import { Link } from 'react-router-dom';
 
 <Link to= '/'>Home</Link>
 <Link to= '/about'>About</Link> 
 ```
+---
