@@ -52,7 +52,7 @@ in a rendering page:
 ```
 import { BrowserRouter as Router, Route } from 'react-router-dom';
 ```
-> _*for GitHub Pages use HashRouter:_
+> 👀 _for GitHub Pages use HashRouter:_
 ```
 import {HashRouter as Router, Route} from 'react-router-dom';
 ```
