@@ -33,7 +33,7 @@ $ git clone [url] (Downloads a project and its entire version history)
 ## Update the local repository from remote:
 
 🚀  
-`git pull [remote repository] [repository]`
+`git pull [remote repository] [branch]`
 
 ## Branching a repository:
 
