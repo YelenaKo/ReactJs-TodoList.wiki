@@ -29,15 +29,17 @@ $ git init [project-name] (Creates a new local repository with the specified nam
 ```
 $ git clone [url] (Downloads a project and its entire version history)
 ```
+
+## Update the local repository from remote:
+
+🚀  
+`git pull [remote repository] [branch]`
+
 ## Production Build:
 
 ```
 npm run build (creates a build directory of your app)
 ```
-## Update the local repository from remote:
-
-🚀  
-`git pull [remote repository] [branch]`
 
 ## Branching a repository:
 
