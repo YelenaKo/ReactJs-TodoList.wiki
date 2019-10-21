@@ -29,7 +29,11 @@ $ git init [project-name] (Creates a new local repository with the specified nam
 ```
 $ git clone [url] (Downloads a project and its entire version history)
 ```
+## Production Build:
 
+```
+npm run build (creates a build directory of your app)
+```
 ## Update the local repository from remote:
 
 🚀  
@@ -75,7 +79,6 @@ git push -u origin
 or 
 git push --all origin master
 ``` 
-
 ## Refactor file names:
 
 ```
