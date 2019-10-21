@@ -2,7 +2,7 @@
 * [Set a new remote](#set-a-new-remote)
 * [Create new local repositories](#create-new-local-repositories)
 * [Update the local repository from remote](#update-the-local-repository-from-remote)
-* [Production Build](#npm run build)
+* [Production Build](#production-build)
 * [Branching a repository](#branching-a-repository)
 * [Commit and push](#commit-and-push)
 * [Refactor file names](#refactor-file-names)
@@ -34,7 +34,9 @@ $ git clone [url] (Downloads a project and its entire version history)
 ## Update the local repository from remote:
 
 🚀  
-`git pull [remote repository] [branch]`
+```
+git pull [remote repository] [branch]
+```
 
 ## Production Build:
 
