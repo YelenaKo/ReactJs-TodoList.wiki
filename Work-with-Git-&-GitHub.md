@@ -2,6 +2,7 @@
 * [Set a new remote](#set-a-new-remote)
 * [Create new local repositories](#create-new-local-repositories)
 * [Update the local repository from remote](#update-the-local-repository-from-remote)
+* [Production Build](#npm run build)
 * [Branching a repository](#branching-a-repository)
 * [Commit and push](#commit-and-push)
 * [Refactor file names](#refactor-file-names)
@@ -37,6 +38,7 @@ $ git clone [url] (Downloads a project and its entire version history)
 
 ## Production Build:
 
+🚀  
 ```
 npm run build (creates a build directory of your app)
 ```
