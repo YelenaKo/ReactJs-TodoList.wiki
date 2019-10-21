@@ -20,7 +20,9 @@ $ git config --global user.email "[email address]"
 
 ## Set a new remote:
 
-`git remote add origin https://github.com/user/repo.git`
+```
+git remote add origin https://github.com/user/repo.git
+```
 
 ## Create new local repositories:
 
@@ -75,7 +77,9 @@ git add .
 ```
 🚀 
 
-`git commit -m "message"`
+```
+git commit -m "message"
+```
 
 🚀 
 ```
