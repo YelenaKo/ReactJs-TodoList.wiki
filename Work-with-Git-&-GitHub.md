@@ -17,6 +17,13 @@ $ git config --global user.email "[email address]"
 (Sets the email you want to be attached to your commit transactions)
 ```
 
+Shows the URLs of remotes you connected:
+```
+$ git remote -v
+origin	https://github.com/name/repo(fetch)
+origin	https://github.com/name/repo(push)
+```
+
 ## Set a new remote:
 
 ```
@@ -78,8 +85,6 @@ git commit -m "message"
 git push --all origin
 or
 git push -u origin
-or 
-git push --all origin master
 ``` 
 ## Refactor file names:
 
