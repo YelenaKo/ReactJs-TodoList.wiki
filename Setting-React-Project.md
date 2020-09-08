@@ -8,7 +8,7 @@
 
 ### To create React App:
 
-:octocat: `npx create-react-app my-app`  
+:octocat: `npx create-react-app [my-app]`  
 
 :octocat: `cd [my-app-folder]`
 
