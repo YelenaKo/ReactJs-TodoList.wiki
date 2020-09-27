@@ -5,6 +5,9 @@
 * [Branching a repository](#branching-a-repository)
 * [Commit and push](#commit-and-push)
 * [Refactor file names](#refactor-file-names)
+* [Remove folder from GitHub](#remove-folder-from-GitHub)
+* [Solving errors](#solving-errors)
+
 ---
 ## CONFIGURE TOOLING
 ### Configure user information for all local repositories:
@@ -24,11 +27,15 @@ origin	https://github.com/name/repo(fetch)
 origin	https://github.com/name/repo(push)
 ```
 
+***
+
 ## Set a new remote:
 
 ```
 git remote add origin https://github.com/user/repo.git
 ```
+
+***
 
 ## Create new local repositories:
 
@@ -39,12 +46,16 @@ $ git init [project-name] (Creates a new local repository with the specified nam
 $ git clone [url] (Downloads a project and its entire version history)
 ```
 
+***
+
 ## Update the local repository from remote:
 
 🚀  
 ```
 git pull [remote repository] [branch]
 ```
+
+***
 
 ## Branching a repository:
 
@@ -64,6 +75,9 @@ git merge [branch] (combines the specified branch’s history into the current b
 ```
 $ git branch -d [branch-name] (deletes the specified branch)
 ```
+
+***
+
 ## Commit and push:
 
 🚀 
@@ -86,6 +100,9 @@ git push --all origin
 or
 git push -u origin
 ``` 
+
+***
+
 ## Refactor file names:
 
 ```
@@ -94,3 +111,52 @@ git rm [file] (delete the file from the working directory and stages the deletio
 ```
 git mv [file-original] [file-renamed] (changes the file name and prepares it for commit)
 ```
+
+***
+
+## Remove folder from GitHub
+
+**via GitHub interface**
+
+> Delete all files inside the folder and GitHub deletes the folder automatically. *You cannot remove the whole folder directly via GitHub interface
+
+
+**via local repository**
+
+> `git rm -r folder-name` 
+
+> `git commit -m "your commit"`
+
+> `git push origin master`
+
+***
+
+## Solving errors:
+
+**_Permission denied_** during upload repo,
+
+```
+$ git push --all origin
+remote: Permission to Username/repo.git denied to anotherUsername.
+fatal: unable to access 'https://github.com/currentUsername/repo.git/': The requested URL returned error: 403
+```
+
+- Change  GitHub credentials (account and password)
+
+>  Windows:
+
+>  go to Credential Manager (Control Panel\All Control Panel Items\Credential Manager -> Windows credentials -> Generic credentials)
+
+>  find git:https//github.com and remove the Github keys
+
+- check your settings  `$ git config --list`, set new
+```
+$ git config --global user.name "[name]" 
+$ git config --global user.email "[email address]"
+```
+
+***
+
+**_fatal: refusing to merge unrelated histories_**
+
+`git pull origin master --allow-unrelated-histories`
