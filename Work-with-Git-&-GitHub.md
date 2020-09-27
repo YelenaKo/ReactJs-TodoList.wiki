@@ -1,3 +1,5 @@
+## Git & GitHub
+
 * [Configure user information for all local repositories](#configure-tooling)
 * [Set a new remote](#set-a-new-remote)
 * [Create new local repositories](#create-new-local-repositories)
@@ -29,6 +31,9 @@ origin	https://github.com/name/repo(push)
 
 ***
 
+[▲ Page Up](#git--github)
+
+
 ## Set a new remote:
 
 ```
@@ -47,6 +52,9 @@ $ git clone [url] (Downloads a project and its entire version history)
 ```
 
 ***
+
+[▲ Page Up](#git--github)
+
 
 ## Update the local repository from remote:
 
@@ -103,6 +111,9 @@ git push -u origin
 
 ***
 
+[▲ Page Up](#git--github)
+
+
 ## Refactor file names:
 
 ```
@@ -129,7 +140,12 @@ git mv [file-original] [file-renamed] (changes the file name and prepares it for
 
 > `git push origin master`
 
+*delete files `rm` , directories `rm -r`
+
 ***
+
+[▲ Page Up](#git--github)
+
 
 ## Solving errors:
 
@@ -185,3 +201,11 @@ the command is used to merge two histories of project, that started their life i
 </td>
 </tr>
 </table>
+
+[▲ Page Up](#git--github)
+
+---
+
+### [◁◁ Cheat Sheets Home page](https://github.com/YelenaKo/cheat-sheets) 
+
+---
