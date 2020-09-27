@@ -133,30 +133,55 @@ git mv [file-original] [file-renamed] (changes the file name and prepares it for
 
 ## Solving errors:
 
-**_Permission denied_** during upload repo,
+<table>
+<tr>
+<td>
+
+❓ **_Permission denied_** during upload repo,
+
+<ins>_example_</ins>
 
 ```
 $ git push --all origin
 remote: Permission to Username/repo.git denied to anotherUsername.
 fatal: unable to access 'https://github.com/currentUsername/repo.git/': The requested URL returned error: 403
 ```
+❕ <ins>_solution_</ins>
 
 - Change  GitHub credentials (account and password)
 
->  Windows:
+  Windows:
 
->  go to Credential Manager (Control Panel\All Control Panel Items\Credential Manager -> Windows credentials -> Generic credentials)
+  - go to Credential Manager (_Control Panel\All Control Panel Items\Credential Manager -> Windows credentials -> Generic credentials_)
 
->  find git:https//github.com and remove the Github keys
+  - find _git:https//github.com_ and remove the Github keys
 
-- check your settings  `$ git config --list`, set new
+- also check your settings  `$ git config --list`, set new if needed
 ```
 $ git config --global user.name "[name]" 
 $ git config --global user.email "[email address]"
 ```
 
-***
+</td>
+</tr>
+</table>
 
-**_fatal: refusing to merge unrelated histories_**
+<table>
+<tr>
+<td>
 
-`git pull origin master --allow-unrelated-histories`
+❓ **_refusing to merge unrelated histories_**
+
+<ins>_example_</ins>
+
+```fatal: refusing to merge unrelated histories```
+
+❕  <ins>_solution_</ins>
+
+```git pull origin master --allow-unrelated-histories```
+
+the command is used to merge two histories of project, that started their life independently
+
+</td>
+</tr>
+</table>
