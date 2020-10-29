@@ -1,5 +1,6 @@
 ## Git & GitHub
 
+* [Download GIT and start working](#download-git-and-start-working)
 * [Configure user information for all local repositories](#configure-tooling)
 * [Set a new remote](#set-a-new-remote)
 * [Create new local repositories](#create-new-local-repositories)
@@ -11,6 +12,52 @@
 * [Solving errors](#solving-errors)
 
 ---
+
+## Download GIT and start working:
+
+* _Create an account on **https://github.com/**, if you don't have one_
+
+* _Create a new repository on GitHub_
+
+* To check if you have git on your computer, open a terminal window and type `git` or `git --version`.
+
+* If you don't have one, download it from **https://git-scm.com/downloads**, then install it.
+
+* Use terminal (cmd, bash, or shell) on your computer to work with Git.
+
+   * `git --help` - common Git commands used in various situations.
+
+   * `git help <command>` or `git help <concept>` - to read about a specific subcommand or concept in documentation.
+
+   * `dir` (Windows),  `ls` (MAC) - list of folders.
+
+   * `cd "your project"`  takes you to your project folder:
+
+      * `cd\` takes you to the **top directory** `C:\>`
+
+      * `cd..` takes you one **folder up**
+
+      * `cd directory`,  `cd next/specific-directory`,  `cd C:\Users\specific-directory` takes you to a **specific directory**
+
+   * ❗ `git init` - initialization new Git repository in your project directory (create new system folder .git).
+
+   _After you have finished working on project files:_
+
+   * `git status` - show what files were changed and are not tracked by Git.
+
+   * ❗ `git add . ` - add all files to Git. 
+
+     (`git rm --cached <file>`- unstage and remove paths)
+
+   * ❗ `git commit -m 'commit message'`
+
+
+
+
+***
+
+[▲ Page Up](#git--github)
+
 ## CONFIGURE TOOLING
 ### Configure user information for all local repositories:
 ```
@@ -89,12 +136,10 @@ $ git branch -d [branch-name] (deletes the specified branch)
 ## Commit and push:
 
 🚀 
-```
-git add -A
-or 
-git add --all 
-or 
+``` 
 git add .
+or
+git add index.html 
 ```
 🚀 
 
