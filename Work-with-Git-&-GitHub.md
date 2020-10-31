@@ -49,7 +49,17 @@
 
      (`git rm --cached <file>`- unstage and remove paths)
 
-   * ❗ `git commit -m 'commit message'`
+   * ❗ `git commit -m 'commit message'` - save the changes to the project history.
+
+   * ❗ `git config --global user.name "[name]"`  - configure user information for all local repositories
+
+       `git config --global user.email "[email address]"` 
+
+   * `git branch -M main` rename branch "master" to "main"
+
+   * ❗ `git remote add origin https://github.com/user/repo.git` - set a new remote
+
+   * ❗ `git push -u origin master` or `git push -u origin main` - push your local changes to your remote repository (master or main branch)
 
 
 
