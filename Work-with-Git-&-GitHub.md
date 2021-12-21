@@ -105,6 +105,7 @@ $ git config --global core.autocrlf true
 ```
 $ git config --global core.autocrlf input
 ```
+http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration#_formatting_and_whitespace
 ***
 
 [▲ Page Up](#git--github)
