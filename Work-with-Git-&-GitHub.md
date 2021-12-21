@@ -86,19 +86,22 @@ origin	https://github.com/name/repo(fetch)
 origin	https://github.com/name/repo(push)
 ```
 
-### Line ending conversion: <br>
-*Git configuration options, helping avoid cross-platform collaborations issues*
+***
 
-| Operating system | Defining new line <br> in coding system  |
-| :---: | :---: |
-| Linux, macOS ... | `LF`(line feed) |
-| Microsoft Windows, DOS ... | `CR`(carriage return) + <br> `LF`(line feed) or <br> `CRLF` |
+### Line ending conversion:<br>
+*Git configuration options, helping avoid cross-platform collaborations issues:*
 
-**Windows:**  convert `LF` into `CRLF` by seting `true` when you check out code:
+<table>
+<tr><td> Linux, macOS ... </td><td> LF (line feed) </td></tr>
+<tr></tr>
+<tr><td> Microsoft Windows, DOS ... </td><td> CR (carriage return) + <br> LF (line feed) or <br> CRLF </td></tr>
+</table>
+
+<u>**Windows:**</u>  convert `LF` into `CRLF` by setting `core.autocrlf` `true` when you check out code:
 ```
 $ git config --global core.autocrlf true
 ```
-**Linux** or **macOS:** convert `CRLF` to `LF` by setting `core.autocrlf` to `input`
+<u>**Linux** or **macOS:**</u> convert `CRLF` to `LF` by setting `core.autocrlf` to `input`:
 ```
 $ git config --global core.autocrlf input
 ```
@@ -220,9 +223,6 @@ git mv [file-original] [file-renamed] (changes the file name and prepares it for
 
 ## Solving errors:
 
-<table>
-<tr>
-<td>
 
 ❓ **_Permission denied_** during upload repo,
 
@@ -248,10 +248,6 @@ fatal: unable to access 'https://github.com/currentUsername/repo.git/': The requ
 $ git config --global user.name "[name]" 
 $ git config --global user.email "[email address]"
 ```
-
-</td>
-</tr>
-</table>
 
 <table>
 <tr>
