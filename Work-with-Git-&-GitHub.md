@@ -86,6 +86,22 @@ origin	https://github.com/name/repo(fetch)
 origin	https://github.com/name/repo(push)
 ```
 
+### Line ending conversion: <br>
+*Git configuration options, helping avoid cross-platform collaborations issues*
+
+| Operating system | Defining new line <br> in coding system  |
+| :---: | :---: |
+| Linux, macOS ... | `LF`(line feed) |
+| Microsoft Windows, DOS ... | `CR`(carriage return) + <br> `LF`(line feed) or <br> `CRLF` |
+
+**Windows:**  convert `LF` into `CRLF` by seting `true` when you check out code:
+```
+$ git config --global core.autocrlf true
+```
+**Linux** or **macOS:** convert `CRLF` to `LF` by setting `core.autocrlf` to `input`
+```
+$ git config --global core.autocrlf input
+```
 ***
 
 [▲ Page Up](#git--github)
