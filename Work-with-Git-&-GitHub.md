@@ -21,7 +21,7 @@
 
 * To check if you have git on your computer, open a terminal window and type `git` or `git --version`.
 
-* If you don't have one, download it from **<a href="https://git-scm.com/downloads" target="_blank"> https://git-scm.com/downloads </a>**, then install it.
+* If you don't have one, download it from **<a href="https://git-scm.com/downloads" target="_blank" rel="noopener"> https://git-scm.com/downloads </a>**, then install it.
 
 * To update Git to latest version via terminal: `git clone https://github.com/git/git`
 
