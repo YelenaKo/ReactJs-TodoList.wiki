@@ -23,7 +23,7 @@
 
 * If you don't have one, download it from **https://git-scm.com/downloads**, then install it.
 
-* To update Git to latest version via terminal: **git clone https://github.com/git/git**
+* To update Git to latest version via terminal: `git clone https://github.com/git/git`
 
 * Use terminal (cmd, bash, or shell) on your computer to work with Git.
 
