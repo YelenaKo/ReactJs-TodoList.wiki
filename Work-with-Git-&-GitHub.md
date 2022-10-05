@@ -155,13 +155,14 @@ or
 git checkout [master or another branch]
 ```
 
-```
-git merge [branch] (combines the specified branch’s history into the current branch)
-```
 
-```
-$ git branch -d [branch-name] (deletes the specified branch)
-```
+`git merge [branch]` combines the specified branch’s history into the current branch
+
+`$ git branch -d [branch-name]` deletes the specified branch
+
+`git branch` shows all local branches of your repo. Your current branch will be starred
+
+`git branch --show-current` shows your current branch
 
 ***
 
