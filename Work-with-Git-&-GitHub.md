@@ -27,6 +27,14 @@
 
 * Use terminal (cmd, bash, or shell) on your computer to work with Git.
 
+   * ❗For first time using Git **configure user information (GitHub credentials) for all local repositories:**
+
+       `git config` or `$ git config --list` lets your know configuration variables
+        
+       ```
+       git config --global user.name "[name]" 
+       git config --global user.email "[email address]" - sets name/email user information
+       ```
    * `git --help` - common Git commands used in various situations.
 
    * `git help <command>` or `git help <concept>` - to read about a specific subcommand or concept in documentation.
@@ -47,21 +55,17 @@
 
    * `git status` - show what files were changed and are not tracked by Git.
 
-   * ❗ `git add . ` - add all files to Git. 
+   * ❗✨ `git add . ` - add all files to Git. 
 
      (`git rm --cached <file>`- unstage and remove paths)
 
-   * ❗ `git commit -m 'commit message'` - save the changes to the project history.
-
-   * ❗ `git config --global user.name "[name]"`  - configure user information for all local repositories
-
-       `git config --global user.email "[email address]"` 
+   * ❗✨ `git commit -m 'commit message'` - save the changes to the project history.
 
    * `git branch -M main` rename branch "master" to "main"
 
    * ❗ `git remote add origin https://github.com/user/repo.git` - set a new remote
 
-   * ❗ `git push -u origin master` or `git push -u origin main` - push your local changes to your remote repository (master or main branch)
+   * ❗✨ `git push -u origin master` or `git push -u origin main` - push your local changes to your remote repository (master or main branch)
 
 
 
@@ -71,15 +75,13 @@
 [▲ Page Up](#git--github)
 
 ## CONFIGURE TOOLING
-### Configure user information for all local repositories:
+### Configure user information (GitHub credentials) for all local repositories:
+Name and email will be attached to your commit transactions
 ```
-$ git config --global user.name "[name]" 
-(Sets the name you want to be attached to your commit transactions)
+$ git config --global user.name "name" 
+$ git config --global user.email "email address" 
 ```
-```
-$ git config --global user.email "[email address]" 
-(Sets the email you want to be attached to your commit transactions)
-```
+`$ git config --list` check your settings  
 
 Shows the URLs of remotes you connected:
 ```
@@ -172,7 +174,7 @@ git checkout [master or another branch]
 ``` 
 git add .
 or
-git add index.html 
+git add [filename]
 ```
 🚀 
 
