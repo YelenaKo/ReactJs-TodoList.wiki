@@ -146,6 +146,18 @@ git pull [remote repository] [branch]
 
 ***
 
+## Undo git pull
+
+```
+git reflog
+
+aa2fefa HEAD@{0}: commit: your commit message 3
+bb5e5aa HEAD@{1}: commit: your commit message 2
+89a81b0 HEAD@{2}: commit (initial): your commit message 1 
+
+git reset --hard aa2fefa (where aa2fefa is your last commit id)
+```
+
 ## Branching a repository:
 
 🚀  
